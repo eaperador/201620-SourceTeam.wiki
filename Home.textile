@@ -1,0 +1,256 @@
+<table>
+	<thead>
+		<tr>
+			<td>Entidad</td>
+			<td>Servicio</td>
+			<td>Requerimiento</td>
+			<td>Postman</td>
+			<td>Aplicaci&oacute;n Web</td>
+			<td>Descripci&oacute;n del problema</td>
+		</tr>
+		</thead>
+		<tbody>
+		<tr>
+			<td>Critico</td>
+			<td>/POST</td>
+			<td>Agregar un nuevo critico a la información del servidor.</td>
+			<td>Funciona</td>
+			<td>Funciona</td>
+			<td>N/A</td>
+		</tr>
+		<tr>
+			<td>Critico</td>
+			<td>/GET/{id}</td>
+			<td>Observar las diferentes películas teatros y festivales que hay en el sistema (Criticos)</td>
+			<td>Funciona</td>
+			<td>Funciona</td>
+			<td>N/A</td>
+		</tr>
+		<tr>
+			<td>Critico</td>
+			<td>/PUT/{id}</td>
+			<td>Permite modificar la información de los distintos teatros, festivales, críticos o películas en el sistema</td>
+			<td>Funciona</td>
+			<td>Funciona</td>
+			<td>N/A</td>
+		</tr>
+		<tr>
+			<td>Critico</td>
+			<td>/DELETE/{id}</td>
+			<td>Permite modificar la información de los distintos teatros, festivales, críticos o películas en el sistema</td>
+			<td>Funciona</td>
+			<td>Funciona</td>
+			<td></td>
+		</tr>
+		<tr>
+			<td colspan="5"></td>
+		</tr>
+		<tr>
+			<td>Festival</td>
+			<td>/POST</td>
+			<td>El administrador crea un nuevo festival</td>
+			<td>Funciona</td>
+			<td>Funciona</td>
+			<td>N/A</td>
+		</tr>
+		<tr>
+			<td>FESTIVAL</td>
+			<td>/GET/{id}</td>
+			<td>Observar las diferentes películas teatros y festivales que hay en el sistema</td>
+			<td>Funciona</td>
+			<td>Funciona</td>
+			<td>N/A</td>
+		</tr>
+		<tr>
+			<td>FESTIVAL</td>
+			<td>/PUT</td>
+			<td>Permite modificar la información de los distintos teatros, festivales, críticos o películas en el sistema</td>
+			<td>Funciona</td>
+			<td>Funciona</td>
+			<td>N/A</td>
+		</tr>
+		<tr>
+			<td>FESTIVAL</td>
+			<td>/DELETE/{id}</td>
+			<td>Permite modificar la información de los distintos teatros, festivales, críticos o películas en el sistema</td>
+			<td>Funciona</td>
+			<td>Funciona</td>
+			<td>N/A</td>
+		</tr>
+		<tr>
+			<td colspan="5"></td>
+		</tr>
+		<tr>
+			<td>TEATRO</td>
+			<td>/POST</td>
+			<td>Crear un teatro</td>
+			<td>Funciona</td>
+			<td>Funciona</td>
+			<td>N/A</td>
+		</tr>
+		<tr>
+			<td>TEATRO</td>
+			<td>/GET/{id}</td>
+			<td>Observar las diferentes películas teatros y festivales que hay en el sistema</td>
+			<td>Funciona</td>
+			<td>Funciona</td>
+			<td>N/A</td>
+		</tr>
+		<tr>
+			<td>Teatro</td>
+			<td>/DELETE/{id}</td>
+			<td>Permite modificar la información de los distintos teatros, festivales, críticos o películas en el sistema</td>
+			<td>Funciona</td>
+			<td>Funciona</td>
+			<td>N/A</td>
+		</tr>
+		<tr>
+			<td>TEATRO</td>
+			<td>/PUT/{id}</td>
+			<td>Permite modificar la información de los distintos teatros, festivales, críticos o películas en el sistema</td>
+			<td>Funciona</td>
+			<td>Funciona</td>
+			<td>N/A</td>
+		</tr>
+		<tr>
+			<td colspan="5"></td>
+		</tr>
+		<tr>
+			<td>PELICULA</td>
+			<td>/POST</td>
+			<td>El administrador agrega una pelicula al sistema con su información correspondiente</td>
+			<td>Funciona</td>
+			<td>Funciona</td>
+			<td>N/A</td>
+		</tr>
+		<tr>
+			<td>PELICULA</td>
+			<td>/PUT/{id}</td>
+			<td>Permite modificar la información de los distintos teatros, festivales, críticos o películas en el sistema</td>
+			<td>Funciona</td>
+			<td>Funciona</td>
+			<td>N/A</td>
+		</tr>
+		<tr>
+			<td>PELICULA</td>
+			<td>/GET/{id}</td>
+			<td>Observar las diferentes películas teatros y festivales que hay en el sistema</td>
+			<td>Funciona</td>
+			<td>Funciona</td>
+			<td>N/A</td>
+		</tr>
+		<tr>
+			<td>PELICULA</td>
+			<td>/DELETE/{id}</td>
+			<td>Permite modificar la información de los distintos teatros, festivales, críticos o películas en el sistema</td>
+			<td>Funciona</td>
+			<td>Funciona</td>
+			<td>N/A</td>
+		</tr>
+		<tr>
+			<td colspan="5"></td>
+		</tr>
+		<tr>
+			<td>CLIENTE</td>
+			<td>/POST</td>
+			<td>Crear una cliente</td>
+			<td>Funciona</td>
+			<td>Funciona</td>
+			<td>N/A</td>
+		</tr>
+		<tr>
+			<td>CLIENTE</td>
+			<td>/PUT/{id}</td>
+			<td>Actualizar la información de un cliente</td>
+			<td>Funciona</td>
+			<td>Funciona</td>
+			<td>N/A</td>
+		</tr>
+		<tr>
+			<td>CLIENTE</td>
+			<td>/GET/{id}</td>
+			<td>Consultar un cliente</td>
+			<td>Funciona</td>
+			<td>Funciona</td>
+			<td>N/A</td>
+		</tr>
+		<tr>
+			<td>CLIENTE</td>
+			<td>/DELETE/{id}</td>
+			<td>Eliminar un cliente</td>
+			<td>Funciona</td>
+			<td>Funciona</td>
+			<td>N/A</td>
+		</tr>
+		<tr>
+			<td colspan="5"></td>
+		</tr>
+		<tr>
+			<td>SALAS</td>
+			<td>/POST</td>
+			<td>Crear una sala</td>
+			<td>Funciona</td>
+			<td>No implementado</td>
+			<td>N/A</td>
+		</tr>
+		<tr>
+			<td>SALAS</td>
+			<td>/GET/{id}</td>
+			<td>Consultar una sala</td>
+			<td>Funciona</td>
+			<td>No implementado</td>
+			<td>N/A</td>
+		</tr>
+		<tr>
+			<td>SALAS</td>
+			<td>/PUT/{id}</td>
+			<td>Modificar una sala</td>
+			<td>Funciona</td>
+			<td>No implementado</td>
+			<td>N/A</td>
+		</tr>
+		<tr>
+			<td>SALA</td>
+			<td>/DELETE/{id}</td>
+			<td>Eliminar una sala</td>
+			<td>Funciona</td>
+			<td>No funciona</td>
+			<td>N/A</td>
+		</tr>
+                <tr>
+			<td colspan="5"></td>
+		</tr>
+		<tr>
+			<td>SILLA</td>
+			<td>/POST</td>
+			<td>Crear una silla</td>
+			<td>No Funciona</td>
+			<td>No implementado</td>
+			<td>Faltaban anotaciones de Contexto</td>
+		</tr>
+		<tr>
+			<td>SILLA</td>
+			<td>/GET/{id}</td>
+			<td>Consultar una silla</td>
+			<td>No Funciona</td>
+			<td>No implementado</td>
+			<td>Faltaban unas anotaciones de Contexto</td>
+		</tr>
+		<tr>
+			<td>SILLAS</td>
+			<td>/PUT/{id}</td>
+			<td>Modificar una silla</td>
+			<td>Funciona</td>
+			<td>No implementado</td>
+			<td>Funciona despues de corregir las anotaciones @Context</td>
+		</tr>
+		<tr>
+			<td>SILLAS</td>
+			<td>/DELETE/{id}</td>
+			<td>Eliminar una Silla</td>
+			<td>Funciona</td>
+			<td>No funciona</td>
+			<td>Funciona despues de corregir las anotaciones @Context</td>
+		</tr>
+	</tbody>
+</table>
